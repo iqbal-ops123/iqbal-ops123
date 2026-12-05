@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqbal-badruddin-300177117)
 ![Master's, University of Waterloo](https://img.shields.io/badge/Master's-University_of_Waterloo-FFD54F?style=flat&labelColor=111111)
-![Pakistan to Ontario](https://img.shields.io/badge/Pakistan_%E2%86%92_London%2C_Ontario-2c5364?style=flat)
+![Canada, North America](https://img.shields.io/badge/Canada_%C2%B7_North_America-2c5364?style=flat)
 
 </div>
 
@@ -20,7 +20,7 @@ $ cat about.txt
 education  : Master's in Climate Change, University of Waterloo
 building   : PumpGuard, a free scanner that spots pump-and-dump setups
 leading    : AI in Business Club (founder and president)
-roots      : Pakistan, now London, Ontario
+based in   : Canada (North America)
 past lives : climate advocacy, international development, operations
 ```
 
