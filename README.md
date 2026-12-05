@@ -1,48 +1,92 @@
 <div align="center">
 
-# Hi, I'm Iqbal Jamal 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Iqbal%20Jamal&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=a.k.a.%20Antraxx&descAlignY=60&descSize=18" alt="Iqbal Jamal, a.k.a. Antraxx" />
 
-<a href="https://github.com/iqbal-ops123/pumpguard"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=I+build+AI+tools+that+protect+regular+people;Creator+of+PumpGuard;Ivey+MBA+%2727;Founder+of+the+AI+in+Business+Club" alt="Typing animation" /></a>
+<a href="https://github.com/iqbal-ops123/pumpguard"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=I+build+AI+tools+that+protect+regular+people;Creator+of+PumpGuard;Master%27s+in+Climate+Change%2C+Waterloo;Founder+of+the+AI+in+Business+Club" alt="Typing animation" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqbal-badruddin-300177117)
-![Ivey MBA 2027](https://img.shields.io/badge/Ivey_MBA-2027-green?style=for-the-badge)
-![Based in London, Ontario](https://img.shields.io/badge/Based_in-London%2C_Ontario-blue?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqbal-badruddin-300177117)
+![Master's, University of Waterloo](https://img.shields.io/badge/Master's-University_of_Waterloo-FFD54F?style=flat&labelColor=111111)
+![Pakistan to Ontario](https://img.shields.io/badge/Pakistan_%E2%86%92_London%2C_Ontario-2c5364?style=flat)
 
 </div>
 
-## About me
+## $ whoami
 
-- 🎓 Full-time MBA candidate at Ivey Business School, class of 2027
-- 🤖 Founder and President of the AI in Business Club at Ivey
-- 🌍 Originally from Pakistan, now based in London, Ontario
-- 🌱 Background in climate advocacy, international development and operations. I founded Fridays For Future Pakistan, attended COP26 as a youth delegate, and have a Master's in Climate Change from the University of Waterloo
-- 📊 Worked as a Sustainability Operations Consultant at AKDN on a $10M multi-country program
+```text
+$ whoami
+iqbal-ops123  (a.k.a. Antraxx)
 
-## What I'm working on
+$ cat about.txt
+education  : Master's in Climate Change, University of Waterloo
+building   : PumpGuard, a free scanner that spots pump-and-dump setups
+leading    : AI in Business Club (founder and president)
+roots      : Pakistan, now London, Ontario
+past lives : climate advocacy, international development, operations
+```
 
-### 🛡️ PumpGuard
+## 🛡️ PumpGuard: how a coin gets flagged
 
-A free, open-source scanner that flags crypto coins showing pump-and-dump setups on Binance futures. It looks at three things:
+PumpGuard is a free, open-source scanner for crypto traders who do not want to be the last buyer in. It reads public Binance futures data and checks three things:
 
-- **Borrowed-money pressure:** how much leverage is stacked on the coin
-- **Who holds the coin:** how concentrated the holders are
-- **Big wallets moving to exchanges:** a common sign that sellers are getting ready
+```mermaid
+flowchart LR
+    A[Public Binance futures data] --> B[Borrowed-money pressure]
+    A --> C[Who holds the coin]
+    A --> D[Big wallets moving to exchanges]
+    B --> E{0 to 100 fragility score}
+    C --> E
+    D --> E
+    E --> F[Stage label]
+```
 
-It gives each coin a 0 to 100 fragility score and a stage label. The scoring thresholds are v0.1 starting values and have not been backtested yet. PumpGuard is research only, not financial advice.
+Each coin ends up with a stage label in plain English:
 
-## Featured projects
+| Stage | What it means |
+|---|---|
+| 🟢 Quiet, Watch, Fragile | Low to rising concern |
+| 🟠 Squeeze setup | Shorts are crowded, so a squeeze can push price up first |
+| 🔴 Pumping | Price is rising fast with leverage involved, and late buyers are at risk |
+| 🟣 Possible distribution | Leverage is leaving after a pump, so a dump may be starting |
+| ⚫ Post-dump | The crash has most likely already happened |
 
-| Project | What it does | Stack |
-|---|---|---|
-| [pumpguard](https://github.com/iqbal-ops123/pumpguard) | Free Claude skill that flags crypto coins showing pump-and-dump setups | Python |
+The scoring thresholds are v0.1 starting values and have not been backtested yet. PumpGuard is research only, never financial advice.
 
-## Tech stack
+[**→ Try PumpGuard**](https://github.com/iqbal-ops123/pumpguard)
+
+## 🧭 Path so far
+
+```mermaid
+timeline
+    title From climate work to AI tools
+    2012 to 2016 : BSc in International Relations, Iqra University, Islamabad
+    2018 to 2019 : Research Associate at WaterAid, Pakistan
+    2021 to 2022 : Master's in Climate Change, University of Waterloo
+    2023 to 2024 : Sustainability Operations Consultant at AKDN
+    2026 : Founded the AI in Business Club : Built PumpGuard
+```
+
+<details>
+<summary><b>🌍 More about my climate and development work</b></summary>
+
+<br>
+
+- Founded Fridays For Future Pakistan
+- Attended COP26 as a youth delegate
+- Co-authored a 2020 World Economic Forum piece with other youth leaders, covered by The Guardian
+- Appear in the books *Drawn to Change the World* (HarperAlley, 2023) and *Stone Soup for a Sustainable World*
+- Worked on a $10M multi-country program at AKDN
+- Co-authored standard operating procedures for sanitation workers at urban utilities in Pakistan
+- Five published research papers
+
+</details>
+
+## 🧰 Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-## Let's connect
+## 🤝 Say hi
 
-I like talking about AI tools, business and building things that help regular people. Find me on [LinkedIn](https://www.linkedin.com/in/iqbal-badruddin-300177117).
+I like talking about AI tools, climate, and building things that help regular people. Find me on [LinkedIn](https://www.linkedin.com/in/iqbal-badruddin-300177117).
 
 <sub>Nothing here is financial advice.</sub>
