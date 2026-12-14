@@ -5,6 +5,7 @@
 <a href="https://github.com/iqbal-ops123/pumpguard"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=I+build+AI+tools+that+protect+regular+people;Creator+of+PumpGuard;Master%27s+in+Climate+Change%2C+Waterloo;Founder+of+the+AI+in+Business+Club" alt="Typing animation" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iqbal-badruddin-300177117)
+[![TikTok](https://img.shields.io/badge/TikTok-@antraxxtrades-000000?style=flat&logo=tiktok&logoColor=white)](https://www.tiktok.com/@antraxxtrades)
 ![Master's, University of Waterloo](https://img.shields.io/badge/Master's-University_of_Waterloo-FFD54F?style=flat&labelColor=111111)
 ![Canada, North America](https://img.shields.io/badge/Canada_%C2%B7_North_America-2c5364?style=flat)
 
@@ -51,7 +52,7 @@ Each coin ends up with a stage label in plain English:
 
 The scoring thresholds are v0.1 starting values and have not been backtested yet. PumpGuard is research only, never financial advice.
 
-[**→ Try PumpGuard**](https://github.com/iqbal-ops123/pumpguard)
+[**→ Try PumpGuard**](https://github.com/iqbal-ops123/pumpguard) · [**▶ Watch the PumpGuard video on TikTok**](https://www.tiktok.com/@antraxxtrades/video/7719040031175871750)
 
 ## 🧭 Path so far
 
@@ -87,6 +88,6 @@ timeline
 
 ## 🤝 Say hi
 
-I like talking about AI tools, climate, and building things that help regular people. Find me on [LinkedIn](https://www.linkedin.com/in/iqbal-badruddin-300177117).
+I like talking about AI tools, climate, and building things that help regular people. Find me on [LinkedIn](https://www.linkedin.com/in/iqbal-badruddin-300177117) or on TikTok at [@antraxxtrades](https://www.tiktok.com/@antraxxtrades).
 
 <sub>Nothing here is financial advice.</sub>
